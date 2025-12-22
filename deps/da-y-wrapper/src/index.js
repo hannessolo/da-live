@@ -45,6 +45,7 @@ import {
   yXmlFragmentToProsemirrorJSON,
   relativePositionToAbsolutePosition,
   absolutePositionToRelativePosition,
+  updateYFragment,
 } from 'y-prosemirror';
 
 import { MenuItem, Dropdown, renderGrouped, blockTypeItem, wrapItem } from '../../prosemirror-menu/dist/index.js';
@@ -115,4 +116,5 @@ export {
   yXmlFragmentToProsemirrorJSON,
   relativePositionToAbsolutePosition,
   absolutePositionToRelativePosition,
+  updateYFragment,
 };
