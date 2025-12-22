@@ -33,6 +33,7 @@ import * as Y from 'yjs';
 import { WebsocketProvider } from 'y-websocket';
 import {
   ySyncPlugin,
+  ySyncPluginKey,
   yCursorPlugin,
   yUndoPlugin,
   yUndoPluginKey,
@@ -42,6 +43,8 @@ import {
   prosemirrorToYXmlFragment,
   yDocToProsemirrorJSON,
   yXmlFragmentToProsemirrorJSON,
+  relativePositionToAbsolutePosition,
+  absolutePositionToRelativePosition,
 } from 'y-prosemirror';
 
 import { MenuItem, Dropdown, renderGrouped, blockTypeItem, wrapItem } from '../../prosemirror-menu/dist/index.js';
@@ -100,6 +103,7 @@ export {
   Y,
   WebsocketProvider,
   ySyncPlugin,
+  ySyncPluginKey,
   yCursorPlugin,
   yUndoPlugin,
   yUndoPluginKey,
@@ -109,4 +113,6 @@ export {
   prosemirrorToYXmlFragment,
   yDocToProsemirrorJSON,
   yXmlFragmentToProsemirrorJSON,
+  relativePositionToAbsolutePosition,
+  absolutePositionToRelativePosition,
 };
